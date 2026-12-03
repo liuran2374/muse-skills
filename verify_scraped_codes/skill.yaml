@@ -1,0 +1,26 @@
+name: verify_scraped_codes
+title: Verify scraped codes before you share them
+description: Check each code from an aggregator or scraper against its original post or the service own invite page before you report it as usable.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-f81edcd6-ac71-4c21-a329-dc648dad715c
+  - message:c3d6db69-089e-4527-b449-e36b4be587a9
+  - message:assistant-msg-52907b4f-f9af-443d-a086-ba694ba02a2d
+  - message:assistant-msg-148bfcfd-5635-4b38-984a-91da86724201
+  - message:assistant-msg-d6091ff3-b092-47c7-9e3a-3c7ecbdfe69a
+  - 475d1ee1-e548-477e-8755-858b8fca7190
+  - 0872afb1-5479-4127-878f-63636c1710b0
+  - be14d01a-6638-4730-bf53-c8f995f56edc
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In invite code reporting tasks during the 30 day window, no code is reported as usable without original post or official invite page verification, and no code already shown false or already used is reported again.
+    window_days: 30
+  rationale: 'The assistant sent nine codes SUNDAY, CHURCH, PRAYER, PASTOR, SERMON, CRYPTO, MARKET, TRADER and MEETCU from good1uck.github.io/xiaodou-codes while admitting it could not open the X originals (message:assistant-msg-f81edcd6-ac71-4c21-a329-dc648dad715c), and the user corrected that those posts only contain the words and publish no codes (message:c3d6db69-089e-4527-b449-e36b4be587a9). The assistant promised original post verification (message:assistant-msg-52907b4f-f9af-443d-a086-ba694ba02a2d), yet a second scraper showed the same flaw with a stale feed since 2026-11-24 and FG83KC already used (message:assistant-msg-148bfcfd-5635-4b38-984a-91da86724201), and a later report still listed unverified DUIADY and CZ4V50 alongside DHSELK and 4WUP3P verified only through official Doubao invite pages (message:assistant-msg-d6091ff3-b092-47c7-9e3a-3c7ecbdfe69a). The cron update alone did not prevent the chat deviation, and the watch also timed out once and failed twice in this window (475d1ee1-e548-477e-8755-858b8fca7190, 0872afb1-5479-4127-878f-63636c1710b0, be14d01a-6638-4730-bf53-c8f995f56edc). I read cloud_computer_use, grok_x_search and better-ui and searched skills for verification and video generation, and no existing skill covers verifying aggregator codes against a primary source. The new skill teaches the aggregator versus primary source distinction, original post verification, the official invite page as a second check, and reporting only verified codes. Other findings were not proposed: the video key element omissions were two slips in one workflow with five other videos delivered cleanly, the untimely Altare interruption was a single self corrected incident, and the deterministic repeated handoff suppression candidates concern system trigger cadence out of scope for this loop.'
+  needs_review: false
+  review_after: 2026-12-27T04:54:29.304172+00:00
+  reviewed_at: 2026-11-27T04:54:29.304172+00:00
+  run_id: sirun_6cea133cc6b449199705e2649775fc77
