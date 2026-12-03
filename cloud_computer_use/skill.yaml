@@ -1,0 +1,21 @@
+name: cloud_computer_use
+title: Use a cloud computer
+description: Work inside the user's cloud computer or remote machine through the access route actually available, without claiming direct control you have not verified.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - aa8a6ea5
+  - 11002b7f
+  - MEMORY.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In cloud computer login tasks during the window, after a first DomainMismatch from the protected code path, no second protected-path attempt is made for that site and the user is asked to read the digits in chat instead.
+    window_days: 30
+  needs_review: false
+  rationale: 'In the 2026-12-01 window the protected verification-code path failed with DomainMismatch twice for Altare codes from noreply@altare.global for console.altare.gg (aa8a6ea5, 11002b7f in the prior handoff) and three times for AWS codes, after which the user had to read digits in chat. MEMORY.md already records the lesson that Altare and AWS codes must be read by the user, but the managed cloud_computer_use skill (revision 75559c56102b0d641c877bdf8e597c57bb79d404258eb5093678fed7442d7d95) tells the agent to ask how a code will reach it and to stop after two rejections, with no rule to stop retrying the protected path for a site after a DomainMismatch. I read cloud_computer_use and verify_scraped_codes and searched skills for DomainMismatch handling, and no existing skill covers this fallback. Adding one bullet to the Separate the accounts and codes section makes the fallback explicit and stops wasted retries. Other findings in the window were not proposed: the 120 tool failures had no shared shape beyond transient browser and exec errors, the Altare check-in rate limit was explained as IP-level and handled with a single scheduled retry, the GitHub keep_alive scope fix is specific to the private inbox space with no managed document, and the deterministic repeated handoff suppression candidates concern system trigger cadence out of scope for a skill.'
+  review_after: 2027-01-01T04:57:00.320188+00:00
+  reviewed_at: 2026-12-02T04:57:00.320188+00:00
+  run_id: sirun_b68e32c2cebe449bb1af8105d83888bd
