@@ -1,0 +1,5 @@
+name: "video_understand"
+title: "Understand a Video"
+description: "Download a video (Bilibili/YouTube), extract frames and a speech transcript, and extract the speaker's statements and viewpoints."
+category: "Work and knowledge"
+include_in_prompt: true
