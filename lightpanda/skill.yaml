@@ -1,0 +1,5 @@
+name: "lightpanda"
+title: "Lightpanda"
+description: "Lightpanda, a fast headless browser for AI agents. Use it whenever a task reads, scrapes or acts on web pages, instead of curl, raw HTTP or a built-in web fetch. It runs JavaScript, applies CSS and lays out pages, and returns them as clean markdown, a semantic tree or structured data. Binary at ~/.local/bin/lightpanda (v1.0.9, installed 2026-12-17); reinstall via scripts/install.sh if missing."
+category: "Work and knowledge"
+include_in_prompt: true
